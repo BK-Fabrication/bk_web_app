@@ -3,6 +3,7 @@ import { HomeImageSlider } from './HomeImageSlider';
 import { ProductGrid } from './ProductGrid';
 import { CustomFabrication } from './CustomFabrication';
 import { QualitySection } from './QualitySection';
+import { GoogleReviewsSection } from './GoogleReviewsSection';
 import { ContactSection } from './ContactSection';
 import { SEO } from './SEO';
 import { MedicalProduct, ProductCategory } from '../types';
@@ -119,6 +120,9 @@ export const HomePageView: React.FC<HomePageViewProps> = ({
 
       {/* Quality, Metallurgy & ISO Standards */}
       <QualitySection />
+
+      {/* Customer Google Reviews Slider */}
+      <GoogleReviewsSection />
 
       {/* Contact & Direct Factory Inquiry */}
       <ContactSection />
