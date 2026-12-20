@@ -1,38 +1,45 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { ChevronLeft, ChevronRight, ExternalLink, Quote, Star } from 'lucide-react';
 
-const GOOGLE_MAPS_URL = 'https://share.google/ZI2p6kYjkNd8gFscY';
+const GOOGLE_MAPS_URL =
+  'https://www.google.com/maps/place/BK+FABRICATION+(Hospital+Furniture+Mfg+Co)+Hospital+Bed+Manufacturer+in+Bengaluru+INDIA-+Fowler+Bed,+ICU+Bed+Electric,+MANUAL/data=!4m2!3m1!1s0x0:0xaf6404d5a8b502e9?sa=X&ved=1t:2428&ictx=111';
 
 const reviews = [
   {
-    name: 'Hospital Administrator',
-    location: 'Bengaluru',
-    date: 'Recent review',
-    text: 'Excellent quality hospital furniture and very professional service. The team understood our requirements and delivered the equipment as promised.',
+    name: 'Gururaj Rao',
+    location: '1 review · 1 photo',
+    date: 'a year ago',
+    text: 'I recently bought this product for my mother, quality seems to be good and I hope and expect service in future will also be maintained',
   },
   {
-    name: 'Clinic Owner',
-    location: 'Karnataka',
-    date: 'Recent review',
-    text: 'Good fabrication quality and prompt factory support. The stainless steel finish is strong and suitable for regular hospital use.',
+    name: 'Shamarao Thukaram',
+    location: '1 review',
+    date: '6 months ago',
+    text: 'The quality of product, timely delivered, affordable price, customer care, even though small industries their staff hospitality is incredible. Please keep same for your long time stay in the industries. Thank you. S. Thukaram',
   },
   {
-    name: 'Medical Procurement Team',
-    location: 'Bengaluru',
-    date: 'Recent review',
-    text: 'We received the required equipment on schedule with clear specifications and helpful coordination throughout the order.',
+    name: 'Susant Jena',
+    location: 'Local Guide · 6 reviews · 23 photos',
+    date: 'a year ago',
+    text: 'We Purchased 20 Manual Beds, 5 Stretcher Trollies. We were on a tight budget for our expansion phase, and BK provided a very reasonable quote without compromising on quality. The manual beds operate smoothly, and even our staff appreciates how easy they are to clean and maintain',
   },
   {
-    name: 'Nursing Home Manager',
-    location: 'Karnataka',
-    date: 'Recent review',
-    text: 'A reliable manufacturer for custom hospital furniture. The team provided practical suggestions and maintained good build quality.',
+    name: 'Nagaraj s',
+    location: '8 reviews · 2 photos',
+    date: 'a year ago',
+    text: 'The plain examination table is of very good quality. It is sturdy, well-built, and comfortable for patients. The material feels durable and easy to clean. Perfect for daily use in clinics or hospitals. Overall, a reliable and high-quality product.',
   },
   {
-    name: 'Healthcare Facility',
-    location: 'Bengaluru',
-    date: 'Recent review',
-    text: 'Good workmanship, responsive communication, and direct factory pricing. We are satisfied with the overall service experience.',
+    name: 'kumar situ',
+    location: '6 reviews',
+    date: 'a year ago',
+    text: 'Recently I visited BK fabrication to see some medical bed and other furniture, I got to see the cooperative employees and budget reliable products so I ordered 7 beds instantly. Their service was quite impressive and products were of best quality',
+  },
+  {
+    name: 'pravas das',
+    location: '5 reviews · 3 photos',
+    date: 'a year ago',
+    text: 'BK Fabrication excels in manufacturing high-quality medical equipment with precision and durability. Their hospital furniture is top-notch, and their customer service is exceptional. A highly reliable choice!',
   },
 ];
 
@@ -172,7 +179,7 @@ export const GoogleReviewsSection: React.FC = () => {
 
                 <div className="relative mt-4 pl-7">
                   <Quote className="absolute left-0 top-0 w-5 h-5 text-orange-300" />
-                  <p className="text-sm text-slate-600 leading-relaxed">
+                  <p className="text-sm text-slate-600 leading-relaxed line-clamp-5" title={review.text}>
                     {review.text}
                   </p>
                 </div>

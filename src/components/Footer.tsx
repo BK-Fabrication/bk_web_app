@@ -181,7 +181,7 @@ export const Footer: React.FC<FooterProps> = ({
 
             <div className="space-y-2 text-xs text-slate-400">
               <a
-                href="https://share.google/ZI2p6kYjkNd8gFscY"
+                href="https://www.google.com/maps/place/BK+FABRICATION+(Hospital+Furniture+Mfg+Co)+Hospital+Bed+Manufacturer+in+Bengaluru+INDIA-+Fowler+Bed,+ICU+Bed+Electric,+MANUAL/data=!4m2!3m1!1s0x0:0xaf6404d5a8b502e9?sa=X&ved=1t:2428&ictx=111"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-start gap-2 hover:text-orange-400 transition-colors group"
